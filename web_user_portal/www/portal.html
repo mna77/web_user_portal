@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>{{ portal_title | e }}</title>
+{% if favicon_url %}<link rel="icon" href="{{ favicon_url | e }}">{% endif %}
+<link rel="stylesheet" href="/assets/web_user_portal/portal/app.css?v={{ asset_version | e }}">
+<style>:root{--wup-primary:{{ primary | e }};--wup-accent:{{ accent | e }};}</style>
+<script>try{var t=localStorage.getItem("wup-theme");if(t==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}</script>
+</head>
+<body>
+<div id="wup-app"><div class="wup-boot-loader"><div class="wup-spinner"></div></div></div>
+<script type="application/json" id="wup-boot">{{ boot_json | safe }}</script>
+<script src="/assets/web_user_portal/portal/app.js?v={{ asset_version | e }}"></script>
+</body>
+</html>

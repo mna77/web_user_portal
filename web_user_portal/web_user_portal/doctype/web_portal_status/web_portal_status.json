@@ -1,0 +1,80 @@
+{
+ "actions": [],
+ "creation": "2026-11-25 18:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "internal_status",
+  "customer_label",
+  "supplier_label",
+  "color",
+  "step",
+  "description",
+  "hide"
+ ],
+ "fields": [
+  {
+   "fieldname": "internal_status",
+   "fieldtype": "Data",
+   "label": "Internal Status",
+   "in_list_view": 1,
+   "reqd": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "customer_label",
+   "fieldtype": "Data",
+   "label": "Customer Sees",
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "supplier_label",
+   "fieldtype": "Data",
+   "label": "Supplier Sees",
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "color",
+   "fieldtype": "Select",
+   "label": "Colour",
+   "options": "Blue\nGreen\nOrange\nRed\nGray\nPurple\nTeal",
+   "default": "Blue",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "step",
+   "fieldtype": "Int",
+   "label": "Progress Step",
+   "in_list_view": 1,
+   "columns": 1,
+   "description": "1-5. Used by the progress tracker."
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description Shown to Customer / Supplier"
+  },
+  {
+   "fieldname": "hide",
+   "fieldtype": "Check",
+   "label": "Hide Documents in This Status"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-11-25 18:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Web User Portal",
+ "name": "Web Portal Status",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0,
+ "istable": 1,
+ "editable_grid": 1
+}

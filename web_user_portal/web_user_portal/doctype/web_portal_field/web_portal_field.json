@@ -1,0 +1,85 @@
+{
+ "actions": [],
+ "creation": "2026-11-25 18:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "fieldname",
+  "label",
+  "fieldtype",
+  "table_field",
+  "show_customer",
+  "show_supplier",
+  "in_list"
+ ],
+ "fields": [
+  {
+   "fieldname": "fieldname",
+   "fieldtype": "Data",
+   "label": "Field Name",
+   "in_list_view": 1,
+   "reqd": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "label",
+   "fieldtype": "Data",
+   "label": "Label",
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "fieldtype",
+   "fieldtype": "Data",
+   "label": "Type",
+   "in_list_view": 1,
+   "read_only": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "table_field",
+   "fieldtype": "Data",
+   "label": "In Table",
+   "in_list_view": 1,
+   "read_only": 1,
+   "columns": 1,
+   "description": "Filled for fields inside a child table (e.g. items)."
+  },
+  {
+   "fieldname": "show_customer",
+   "fieldtype": "Check",
+   "label": "Customer",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "show_supplier",
+   "fieldtype": "Check",
+   "label": "Supplier",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "in_list",
+   "fieldtype": "Check",
+   "label": "List Column",
+   "in_list_view": 1,
+   "columns": 1,
+   "description": "Show as a column in the portal list."
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-11-25 18:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Web User Portal",
+ "name": "Web Portal Field",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 0,
+ "istable": 1,
+ "editable_grid": 1
+}

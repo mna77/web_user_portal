@@ -1,0 +1,490 @@
+{
+ "actions": [],
+ "creation": "2026-11-25 18:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "general_tab",
+  "enable_customer_portal",
+  "enable_supplier_portal",
+  "portal_name",
+  "company",
+  "column_break_gen",
+  "logo",
+  "favicon",
+  "primary_color",
+  "secondary_color",
+  "login_section",
+  "welcome_title",
+  "welcome_message",
+  "column_break_login",
+  "support_email",
+  "support_phone",
+  "support_address",
+  "allow_password_reset",
+  "open_portal",
+  "documents_tab",
+  "documents_html",
+  "access_section",
+  "show_draft_documents",
+  "show_cancelled_documents",
+  "column_break_access",
+  "share_document_attachments",
+  "account_health",
+  "customer_tab",
+  "allow_orders",
+  "order_as_draft",
+  "order_notification_role",
+  "require_delivery_date",
+  "min_delivery_days",
+  "allow_order_remarks",
+  "column_break_cust",
+  "catalog_source",
+  "catalog_item_groups",
+  "price_list",
+  "show_prices",
+  "show_images",
+  "show_stock",
+  "show_stock_qty",
+  "supplier_tab",
+  "allow_po_accept",
+  "allow_po_reject",
+  "allow_po_modification",
+  "allow_delivery_date",
+  "column_break_supp",
+  "allow_supplier_quotation",
+  "purchase_notification_role",
+  "finance_tab",
+  "show_ledger_customer",
+  "show_ledger_supplier",
+  "ledger_show_remarks",
+  "column_break_fin",
+  "allow_statement_download",
+  "show_outstanding",
+  "show_credit_limit",
+  "messages_tab",
+  "allow_messages",
+  "allow_file_upload",
+  "max_file_size_mb",
+  "allowed_file_types",
+  "column_break_msg",
+  "message_notification_role",
+  "email_notifications"
+ ],
+ "fields": [
+  {
+   "fieldname": "general_tab",
+   "fieldtype": "Tab Break",
+   "label": "General"
+  },
+  {
+   "fieldname": "enable_customer_portal",
+   "fieldtype": "Check",
+   "label": "Enable Customer Portal",
+   "default": "1"
+  },
+  {
+   "fieldname": "enable_supplier_portal",
+   "fieldtype": "Check",
+   "label": "Enable Supplier Portal",
+   "default": "1"
+  },
+  {
+   "fieldname": "portal_name",
+   "fieldtype": "Data",
+   "label": "Portal Name",
+   "default": "Fibersoft Business Connect",
+   "description": "Shown on the login page, the browser tab and the top bar."
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "description": "Company used for new orders and the default ledger."
+  },
+  {
+   "fieldname": "column_break_gen",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "logo",
+   "fieldtype": "Attach Image",
+   "label": "Portal Logo"
+  },
+  {
+   "fieldname": "favicon",
+   "fieldtype": "Attach Image",
+   "label": "Favicon"
+  },
+  {
+   "fieldname": "primary_color",
+   "fieldtype": "Color",
+   "label": "Primary Colour",
+   "default": "#2563eb"
+  },
+  {
+   "fieldname": "secondary_color",
+   "fieldtype": "Color",
+   "label": "Accent Colour",
+   "default": "#0ea5e9"
+  },
+  {
+   "fieldname": "login_section",
+   "fieldtype": "Section Break",
+   "label": "Login Page"
+  },
+  {
+   "fieldname": "welcome_title",
+   "fieldtype": "Data",
+   "label": "Welcome Title",
+   "default": "Welcome back"
+  },
+  {
+   "fieldname": "welcome_message",
+   "fieldtype": "Small Text",
+   "label": "Welcome Message",
+   "default": "Sign in to see your orders, deliveries, invoices and account statement."
+  },
+  {
+   "fieldname": "column_break_login",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "support_email",
+   "fieldtype": "Data",
+   "label": "Support Email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "support_phone",
+   "fieldtype": "Data",
+   "label": "Support Phone"
+  },
+  {
+   "fieldname": "support_address",
+   "fieldtype": "Small Text",
+   "label": "Support Address"
+  },
+  {
+   "fieldname": "allow_password_reset",
+   "fieldtype": "Check",
+   "label": "Allow 'Forgot Password'",
+   "default": "1"
+  },
+  {
+   "fieldname": "open_portal",
+   "fieldtype": "Button",
+   "label": "Open Portal"
+  },
+  {
+   "fieldname": "documents_tab",
+   "fieldtype": "Tab Break",
+   "label": "Documents"
+  },
+  {
+   "fieldname": "documents_html",
+   "fieldtype": "HTML",
+   "label": "Document Visibility"
+  },
+  {
+   "fieldname": "access_section",
+   "fieldtype": "Section Break",
+   "label": "Access Rules"
+  },
+  {
+   "fieldname": "show_draft_documents",
+   "fieldtype": "Check",
+   "label": "Show All Draft Documents",
+   "description": "Off: customers and suppliers only see drafts they created themselves (for example orders placed in the portal)."
+  },
+  {
+   "fieldname": "show_cancelled_documents",
+   "fieldtype": "Check",
+   "label": "Show Cancelled Documents"
+  },
+  {
+   "fieldname": "column_break_access",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "share_document_attachments",
+   "fieldtype": "Check",
+   "label": "Share Files Attached to Documents",
+   "description": "Off (safer): only files exchanged through portal messages are shown. On: every file attached to a visible document can be downloaded."
+  },
+  {
+   "fieldname": "account_health",
+   "fieldtype": "Button",
+   "label": "Check Account Links"
+  },
+  {
+   "fieldname": "customer_tab",
+   "fieldtype": "Tab Break",
+   "label": "Customer"
+  },
+  {
+   "fieldname": "allow_orders",
+   "fieldtype": "Check",
+   "label": "Allow Customers to Place Orders",
+   "default": "1"
+  },
+  {
+   "fieldname": "order_as_draft",
+   "fieldtype": "Check",
+   "label": "Create Orders as Draft",
+   "default": "1",
+   "read_only": 1,
+   "description": "Orders are saved as draft Sales Orders. Your staff review prices and stock and submit them."
+  },
+  {
+   "fieldname": "order_notification_role",
+   "fieldtype": "Link",
+   "label": "Notify Role About New Orders",
+   "options": "Role",
+   "default": "Sales User"
+  },
+  {
+   "fieldname": "require_delivery_date",
+   "fieldtype": "Check",
+   "label": "Ask for Required Delivery Date",
+   "default": "1"
+  },
+  {
+   "fieldname": "min_delivery_days",
+   "fieldtype": "Int",
+   "label": "Earliest Delivery (days from today)",
+   "default": "1"
+  },
+  {
+   "fieldname": "allow_order_remarks",
+   "fieldtype": "Check",
+   "label": "Allow Order Remarks",
+   "default": "1"
+  },
+  {
+   "fieldname": "column_break_cust",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "catalog_source",
+   "fieldtype": "Select",
+   "label": "Products Shown",
+   "options": "All Sales Items\nSelected Item Groups\nParty Specific Items",
+   "default": "All Sales Items",
+   "description": "Party Specific Items uses the 'Party Specific Item' records of each customer (falls back to the item groups below)."
+  },
+  {
+   "fieldname": "catalog_item_groups",
+   "fieldtype": "Table",
+   "label": "Item Groups",
+   "options": "Web Portal Item Group",
+   "depends_on": "eval:doc.catalog_source!='All Sales Items'"
+  },
+  {
+   "fieldname": "price_list",
+   "fieldtype": "Link",
+   "label": "Fallback Price List",
+   "options": "Price List",
+   "description": "Used when the customer and customer group have no default price list."
+  },
+  {
+   "fieldname": "show_prices",
+   "fieldtype": "Check",
+   "label": "Show Prices",
+   "default": "1"
+  },
+  {
+   "fieldname": "show_images",
+   "fieldtype": "Check",
+   "label": "Show Product Images",
+   "default": "1"
+  },
+  {
+   "fieldname": "show_stock",
+   "fieldtype": "Check",
+   "label": "Show In Stock / Out of Stock",
+   "default": "1"
+  },
+  {
+   "fieldname": "show_stock_qty",
+   "fieldtype": "Check",
+   "label": "Show Stock Quantity",
+   "depends_on": "show_stock"
+  },
+  {
+   "fieldname": "supplier_tab",
+   "fieldtype": "Tab Break",
+   "label": "Supplier"
+  },
+  {
+   "fieldname": "allow_po_accept",
+   "fieldtype": "Check",
+   "label": "Allow Purchase Order Acceptance",
+   "default": "1"
+  },
+  {
+   "fieldname": "allow_po_reject",
+   "fieldtype": "Check",
+   "label": "Allow Purchase Order Rejection",
+   "default": "1"
+  },
+  {
+   "fieldname": "allow_po_modification",
+   "fieldtype": "Check",
+   "label": "Allow 'Request Modification'",
+   "default": "1"
+  },
+  {
+   "fieldname": "allow_delivery_date",
+   "fieldtype": "Check",
+   "label": "Allow Expected Delivery Date",
+   "default": "1"
+  },
+  {
+   "fieldname": "column_break_supp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "allow_supplier_quotation",
+   "fieldtype": "Check",
+   "label": "Allow Quotations Against Requests for Quotation",
+   "default": "1"
+  },
+  {
+   "fieldname": "purchase_notification_role",
+   "fieldtype": "Link",
+   "label": "Notify Role About Supplier Responses",
+   "options": "Role",
+   "default": "Purchase User"
+  },
+  {
+   "fieldname": "finance_tab",
+   "fieldtype": "Tab Break",
+   "label": "Finance"
+  },
+  {
+   "fieldname": "show_ledger_customer",
+   "fieldtype": "Check",
+   "label": "Customer Ledger",
+   "default": "1"
+  },
+  {
+   "fieldname": "show_ledger_supplier",
+   "fieldtype": "Check",
+   "label": "Supplier Ledger",
+   "default": "1"
+  },
+  {
+   "fieldname": "ledger_show_remarks",
+   "fieldtype": "Check",
+   "label": "Show Voucher Remarks in Ledger",
+   "description": "Remarks are often internal. Keep off unless your remarks are written for customers."
+  },
+  {
+   "fieldname": "column_break_fin",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "allow_statement_download",
+   "fieldtype": "Check",
+   "label": "Allow Statement Download (PDF / Excel)",
+   "default": "1"
+  },
+  {
+   "fieldname": "show_outstanding",
+   "fieldtype": "Check",
+   "label": "Show Outstanding and Overdue Amounts",
+   "default": "1"
+  },
+  {
+   "fieldname": "show_credit_limit",
+   "fieldtype": "Check",
+   "label": "Show Credit Limit"
+  },
+  {
+   "fieldname": "messages_tab",
+   "fieldtype": "Tab Break",
+   "label": "Messages & Notifications"
+  },
+  {
+   "fieldname": "allow_messages",
+   "fieldtype": "Check",
+   "label": "Allow Messages",
+   "default": "1"
+  },
+  {
+   "fieldname": "allow_file_upload",
+   "fieldtype": "Check",
+   "label": "Allow File Upload",
+   "default": "1"
+  },
+  {
+   "fieldname": "max_file_size_mb",
+   "fieldtype": "Int",
+   "label": "Max File Size (MB)",
+   "default": "5"
+  },
+  {
+   "fieldname": "allowed_file_types",
+   "fieldtype": "Data",
+   "label": "Allowed File Types",
+   "default": "pdf,jpg,jpeg,png,xlsx,xls,csv,doc,docx,txt"
+  },
+  {
+   "fieldname": "column_break_msg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "message_notification_role",
+   "fieldtype": "Link",
+   "label": "Notify Role About General Messages",
+   "options": "Role",
+   "default": "Sales User"
+  },
+  {
+   "fieldname": "email_notifications",
+   "fieldtype": "Check",
+   "label": "Also Email Customers and Suppliers",
+   "default": "1"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-11-25 18:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Web User Portal",
+ "name": "Web Portal Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Web Portal Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "issingle": 1
+}

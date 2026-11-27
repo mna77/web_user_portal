@@ -1,0 +1,175 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"h1\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Customer &amp; Supplier Portal</b></span>\", \"col\": 12}}, {\"id\": \"s0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Portal Settings\", \"col\": 4}}, {\"id\": \"s1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Portal Users\", \"col\": 4}}, {\"id\": \"s2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Portal Documents\", \"col\": 4}}, {\"id\": \"s3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Portal Messages\", \"col\": 4}}, {\"id\": \"s4\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"PO Responses\", \"col\": 4}}, {\"id\": \"s5\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Activity Log\", \"col\": 4}}]",
+ "creation": "2026-11-25 18:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "users",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Web Portal",
+ "links": [
+  {
+   "type": "Card Break",
+   "label": "Setup",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 4,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Web Portal Settings",
+   "link_type": "DocType",
+   "link_to": "Web Portal Settings",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Web Portal Document",
+   "link_type": "DocType",
+   "link_to": "Web Portal Document",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Web Portal Role",
+   "link_type": "DocType",
+   "link_to": "Web Portal Role",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Web Portal User",
+   "link_type": "DocType",
+   "link_to": "Web Portal User",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Card Break",
+   "label": "Activity",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 4,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Web Portal Message",
+   "link_type": "DocType",
+   "link_to": "Web Portal Message",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Web Portal PO Response",
+   "link_type": "DocType",
+   "link_to": "Web Portal PO Response",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Web Portal Notification",
+   "link_type": "DocType",
+   "link_to": "Web Portal Notification",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  },
+  {
+   "type": "Link",
+   "label": "Web Portal Activity",
+   "link_type": "DocType",
+   "link_to": "Web Portal Activity",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 0,
+   "onboard": 0
+  }
+ ],
+ "modified": "2026-11-25 18:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Web User Portal",
+ "name": "Web Portal",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Web Portal Manager"
+  }
+ ],
+ "sequence_id": 40.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "label": "Portal Settings",
+   "link_to": "Web Portal Settings",
+   "type": "DocType",
+   "doc_view": ""
+  },
+  {
+   "color": "Green",
+   "label": "Portal Users",
+   "link_to": "Web Portal User",
+   "type": "DocType",
+   "doc_view": ""
+  },
+  {
+   "color": "Grey",
+   "label": "Portal Documents",
+   "link_to": "Web Portal Document",
+   "type": "DocType",
+   "doc_view": ""
+  },
+  {
+   "color": "Orange",
+   "label": "Portal Messages",
+   "link_to": "Web Portal Message",
+   "type": "DocType",
+   "doc_view": ""
+  },
+  {
+   "color": "Purple",
+   "label": "PO Responses",
+   "link_to": "Web Portal PO Response",
+   "type": "DocType",
+   "doc_view": ""
+  },
+  {
+   "color": "Grey",
+   "label": "Activity Log",
+   "link_to": "Web Portal Activity",
+   "type": "DocType",
+   "doc_view": ""
+  }
+ ],
+ "title": "Web Portal"
+}

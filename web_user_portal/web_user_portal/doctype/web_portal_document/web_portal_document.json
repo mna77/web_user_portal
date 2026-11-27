@@ -1,0 +1,359 @@
+{
+ "actions": [],
+ "creation": "2026-11-25 18:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "document_type",
+  "enabled",
+  "area",
+  "column_break_doc",
+  "icon",
+  "sort_order",
+  "customer_section",
+  "customer_access",
+  "menu_label_customer",
+  "customer_field",
+  "customer_type_field",
+  "customer_child_table",
+  "column_break_cs",
+  "supplier_access",
+  "menu_label_supplier",
+  "supplier_field",
+  "supplier_type_field",
+  "supplier_child_table",
+  "actions_section",
+  "allow_list",
+  "allow_detail",
+  "allow_print",
+  "allow_search",
+  "column_break_act",
+  "allow_messages",
+  "allow_timeline",
+  "allow_attachments",
+  "allow_export",
+  "column_break_act2",
+  "print_format",
+  "letter_head",
+  "notify_on_submit",
+  "notify_on_cancel",
+  "display_section",
+  "date_field",
+  "amount_field",
+  "column_break_disp",
+  "title_field",
+  "status_field",
+  "fields_section",
+  "fields_tools",
+  "fields",
+  "status_section",
+  "status_tools",
+  "statuses"
+ ],
+ "fields": [
+  {
+   "fieldname": "document_type",
+   "fieldtype": "Link",
+   "label": "Document Type",
+   "options": "DocType",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enabled",
+   "default": "1",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "area",
+   "fieldtype": "Select",
+   "label": "Area",
+   "options": "Orders\nDeliveries\nFinance\nPurchasing\nOther",
+   "default": "Orders",
+   "in_list_view": 1,
+   "description": "Portal roles allow or block whole areas (e.g. Accounts Manager sees Finance)."
+  },
+  {
+   "fieldname": "column_break_doc",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "icon",
+   "fieldtype": "Select",
+   "label": "Icon",
+   "options": "file\ncart\ntruck\nreceipt\nwallet\nbox\nclipboard\nbook",
+   "default": "file"
+  },
+  {
+   "fieldname": "sort_order",
+   "fieldtype": "Int",
+   "label": "Menu Order",
+   "default": "50"
+  },
+  {
+   "fieldname": "customer_section",
+   "fieldtype": "Section Break",
+   "label": "Customer Access"
+  },
+  {
+   "fieldname": "customer_access",
+   "fieldtype": "Check",
+   "label": "Visible to Customers",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "menu_label_customer",
+   "fieldtype": "Data",
+   "label": "Menu Label for Customers",
+   "depends_on": "customer_access"
+  },
+  {
+   "fieldname": "customer_field",
+   "fieldtype": "Data",
+   "label": "Customer Field",
+   "depends_on": "customer_access",
+   "description": "Field that holds the Customer, e.g. customer or party_name."
+  },
+  {
+   "fieldname": "customer_type_field",
+   "fieldtype": "Data",
+   "label": "Party Type Field",
+   "depends_on": "customer_access",
+   "description": "Only for documents shared by customers and suppliers, e.g. party_type or quotation_to."
+  },
+  {
+   "fieldname": "customer_child_table",
+   "fieldtype": "Data",
+   "label": "Customer Is in Child Table",
+   "depends_on": "customer_access",
+   "description": "Only if the customer is stored in a table (enter the table field name)."
+  },
+  {
+   "fieldname": "column_break_cs",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "supplier_access",
+   "fieldtype": "Check",
+   "label": "Visible to Suppliers",
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "menu_label_supplier",
+   "fieldtype": "Data",
+   "label": "Menu Label for Suppliers",
+   "depends_on": "supplier_access"
+  },
+  {
+   "fieldname": "supplier_field",
+   "fieldtype": "Data",
+   "label": "Supplier Field",
+   "depends_on": "supplier_access"
+  },
+  {
+   "fieldname": "supplier_type_field",
+   "fieldtype": "Data",
+   "label": "Party Type Field ",
+   "depends_on": "supplier_access"
+  },
+  {
+   "fieldname": "supplier_child_table",
+   "fieldtype": "Data",
+   "label": "Supplier Is in Child Table",
+   "depends_on": "supplier_access",
+   "description": "e.g. suppliers for Request for Quotation."
+  },
+  {
+   "fieldname": "actions_section",
+   "fieldtype": "Section Break",
+   "label": "Allowed Actions"
+  },
+  {
+   "fieldname": "allow_list",
+   "fieldtype": "Check",
+   "label": "List View",
+   "default": "1"
+  },
+  {
+   "fieldname": "allow_detail",
+   "fieldtype": "Check",
+   "label": "Detail View",
+   "default": "1"
+  },
+  {
+   "fieldname": "allow_print",
+   "fieldtype": "Check",
+   "label": "Print / PDF Download",
+   "default": "1"
+  },
+  {
+   "fieldname": "allow_search",
+   "fieldtype": "Check",
+   "label": "Search",
+   "default": "1"
+  },
+  {
+   "fieldname": "column_break_act",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "allow_messages",
+   "fieldtype": "Check",
+   "label": "Messages on This Document",
+   "default": "1"
+  },
+  {
+   "fieldname": "allow_timeline",
+   "fieldtype": "Check",
+   "label": "Progress Tracker and Timeline",
+   "default": "1"
+  },
+  {
+   "fieldname": "allow_attachments",
+   "fieldtype": "Check",
+   "label": "Attachments",
+   "default": "1"
+  },
+  {
+   "fieldname": "allow_export",
+   "fieldtype": "Check",
+   "label": "Export List (Excel)"
+  },
+  {
+   "fieldname": "column_break_act2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "print_format",
+   "fieldtype": "Link",
+   "label": "Print Format",
+   "options": "Print Format",
+   "description": "Use an external print format that shows no internal fields."
+  },
+  {
+   "fieldname": "letter_head",
+   "fieldtype": "Link",
+   "label": "Letter Head",
+   "options": "Letter Head"
+  },
+  {
+   "fieldname": "notify_on_submit",
+   "fieldtype": "Check",
+   "label": "Notify When Submitted",
+   "default": "1"
+  },
+  {
+   "fieldname": "notify_on_cancel",
+   "fieldtype": "Check",
+   "label": "Notify When Cancelled"
+  },
+  {
+   "fieldname": "display_section",
+   "fieldtype": "Section Break",
+   "label": "Display",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "date_field",
+   "fieldtype": "Data",
+   "label": "Date Field"
+  },
+  {
+   "fieldname": "amount_field",
+   "fieldtype": "Data",
+   "label": "Amount Field"
+  },
+  {
+   "fieldname": "column_break_disp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "title_field",
+   "fieldtype": "Data",
+   "label": "Title Field"
+  },
+  {
+   "fieldname": "status_field",
+   "fieldtype": "Data",
+   "label": "Status Field",
+   "description": "status, or workflow_state for documents with a workflow."
+  },
+  {
+   "fieldname": "fields_section",
+   "fieldtype": "Section Break",
+   "label": "Field Visibility",
+   "description": "Tick what customers and suppliers may see. Everything else is never sent to the portal, not even hidden."
+  },
+  {
+   "fieldname": "fields_tools",
+   "fieldtype": "HTML",
+   "label": "Field Tools"
+  },
+  {
+   "fieldname": "fields",
+   "fieldtype": "Table",
+   "label": "Fields",
+   "options": "Web Portal Field"
+  },
+  {
+   "fieldname": "status_section",
+   "fieldtype": "Section Break",
+   "label": "Status Labels",
+   "description": "Internal statuses are never shown as they are. Give each a customer and supplier friendly name."
+  },
+  {
+   "fieldname": "status_tools",
+   "fieldtype": "HTML",
+   "label": "Status Tools"
+  },
+  {
+   "fieldname": "statuses",
+   "fieldtype": "Table",
+   "label": "Statuses",
+   "options": "Web Portal Status"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-11-25 18:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Web User Portal",
+ "name": "Web Portal Document",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Web Portal Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "autoname": "field:document_type",
+ "naming_rule": "By fieldname",
+ "title_field": "document_type"
+}

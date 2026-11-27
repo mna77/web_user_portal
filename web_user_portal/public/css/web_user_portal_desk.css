@@ -1,0 +1,27 @@
+/* Web User Portal: staff-side styles */
+.wup-desk-panel { padding: 10px 0; border-bottom: 1px solid var(--border-color); }
+.wup-desk-head { font-weight: 600; font-size: var(--text-sm); color: var(--text-muted); margin-bottom: 6px; text-transform: uppercase; letter-spacing: .03em; }
+.wup-desk-body { font-size: var(--text-sm); }
+.wup-desk-party { padding: 6px 0; border-bottom: 1px dashed var(--border-color); }
+.wup-desk-party .indicator-pill { margin: 4px 0; }
+.wup-desk-user { color: var(--text-muted); padding-left: 2px; }
+.wup-desk-msgs { max-height: 260px; overflow: auto; margin: 8px 0; display: flex; flex-direction: column; gap: 6px; }
+.wup-desk-msg { background: var(--subtle-fg); border-radius: 8px; padding: 6px 8px; }
+.wup-desk-msg.staff { background: var(--blue-50, #eff6ff); }
+.wup-desk-msg .who { font-size: 11px; color: var(--text-muted); margin-bottom: 2px; }
+.wup-desk-po { border-radius: 8px; padding: 8px; margin-bottom: 8px; border: 1px solid var(--border-color); }
+.wup-desk-po.green { background: var(--green-50, #f0fdf4); border-color: var(--green-200, #bbf7d0); }
+.wup-desk-po.red { background: var(--red-50, #fef2f2); border-color: var(--red-200, #fecaca); }
+.wup-desk-po.orange { background: var(--orange-50, #fff7ed); border-color: var(--orange-200, #fed7aa); }
+
+/* settings: document matrix */
+.wup-matrix { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+.wup-matrix th, .wup-matrix td { padding: 7px 8px; border-bottom: 1px solid var(--border-color); text-align: left; vertical-align: middle; }
+.wup-matrix th { color: var(--text-muted); font-weight: 600; background: var(--subtle-fg); }
+.wup-matrix td.c, .wup-matrix th.c { text-align: center; }
+.wup-matrix tr:hover td { background: var(--subtle-accent); }
+.wup-tools { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0 10px; }
+.wup-tools input[type=search] { max-width: 240px; }
+.wup-health li { margin: 4px 0; }
+.wup-health .error { color: var(--red-600, #dc2626); }
+.wup-health .warn { color: var(--orange-600, #ea580c); }
